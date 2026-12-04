@@ -51,6 +51,22 @@ const INTERNSHIP = {
 const CERTIFICATIONS = [
   {
     id: '01',
+    name: 'Raspberry Pi Platform & Python Programming',
+    issuer: 'Coursera, UC Irvine',
+    date: "NOV '26",
+    cert: asset('assets/RaspberryPi.pdf'),
+    image: asset('assets/CertPreviews/RaspberryPi.png'),
+  },
+  {
+    id: '02',
+    name: 'Introduction to Docker',
+    issuer: 'Coursera, Google Cloud',
+    date: "NOV '26",
+    cert: asset('assets/Docker.pdf'),
+    image: asset('assets/CertPreviews/Docker.png'),
+  },
+  {
+    id: '03',
     name: 'Business Intelligence & Analytics',
     issuer: 'NPTEL, IIT Madras',
     date: "JUN '25",
@@ -58,7 +74,7 @@ const CERTIFICATIONS = [
     image: asset('assets/CertPreviews/BIAA.png'),
   },
   {
-    id: '02',
+    id: '04',
     name: 'Cloud Computing',
     issuer: 'NPTEL, IIT Kharagpur',
     date: "JUN '25",
@@ -66,7 +82,7 @@ const CERTIFICATIONS = [
     image: asset('assets/CertPreviews/CC.png'),
   },
   {
-    id: '03',
+    id: '05',
     name: 'Joy of Computing with Python',
     issuer: 'NPTEL, IIT Ropar',
     date: "NOV '24",
@@ -74,7 +90,7 @@ const CERTIFICATIONS = [
     image: asset('assets/CertPreviews/TJOCWP.png'),
   },
   {
-    id: '04',
+    id: '06',
     name: 'Introduction to IoT',
     issuer: 'Coursera, UC San Diego',
     date: "OCT '24",
